@@ -1,4 +1,3 @@
-import React from "react";
 import img from "./home.jpeg";
 import mri from "./mri.jpeg";
 export default function Hero() {

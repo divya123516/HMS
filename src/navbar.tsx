@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import  { useState, useEffect } from 'react';
 interface NavItem { label: string; href: string; hasDropdown?: boolean;}
 export default function Navbar() {
   const [isDark, setIsDark] = useState(false);
