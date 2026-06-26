@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+:root {
+  --bg-main: rgb(216, 244, 219); 
+  --bg-nav: #ffffff;           
+  --text-main: #000000;  
+  --bg-about: rgb(2, 35, 6);       
+  color-scheme: light;           
+}
+.dark {
+  --bg-main: #000000;            
+  --bg-nav: #444141;            
+  --text-main: #ffffff;  
+  --bg-about: rgb(11, 34, 14);         
+  color-scheme: dark;            
+}
+#root {
+  max-width: 100%;
+  height: 100vh;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+   background-color: var(--bg-main);
+  color: var(--text-main);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-main);
+}
+
+:root {
+  --hover-surface: rgba(15, 23, 42, 0.04);
+  --hover-border: rgba(15, 23, 42, 0.08);
+  --hover-text: #047857;
+}
+
+.dark {
+  --hover-surface: rgba(255, 255, 255, 0.08);
+  --hover-border: rgba(255, 255, 255, 0.14);
+  --hover-text: #86efac;
+}
+
+button,
+a,
+.rounded-2xl,
+.rounded-3xl,
+.rounded-4xl {
+  transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+button:hover {
+  filter: brightness(0.96);
+  transform: translateY(-1px);
+}
+
+.dark button:hover {
+  filter: brightness(1.04);
+}
+
+nav a:hover,
+nav button:not(.bg-emerald-600):hover {
+  color: var(--hover-text);
+}
+
+.rounded-2xl:hover,
+.rounded-3xl:hover,
+.rounded-4xl:hover {
+  box-shadow: 0 20px 50px var(--hover-surface);
+  border-color: var(--hover-border);
+}
